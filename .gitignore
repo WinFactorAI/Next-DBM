@@ -35,4 +35,4 @@ web/build
 /server/resource/dist/*
 node_modules
 next-dbm
-
+.mimosa
