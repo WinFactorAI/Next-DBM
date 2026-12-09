@@ -12,7 +12,7 @@ type OperLog struct {
 	Method     string          `json:"method"`
 	StatusCode int             `json:"statusCode"`
 	ClientIP   string          `gorm:"type:varchar(200)" json:"clientIp"`
-	Latency    int64           `gorm:"type:bigint" json:"latency"`
+	Latency    int64           `gorm:"type:number" json:"latency"`
 	UserAgent  string          `gorm:"type:varchar(500)" json:"userAgent"`
 	Name       string          `gorm:"type:varchar(200)" json:"name"`
 	Created    common.JsonTime `gorm:"type:timestamp" json:"created"`
